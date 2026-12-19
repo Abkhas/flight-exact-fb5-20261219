@@ -1,0 +1,7 @@
+# The built entry (main.ts writes it) and the dev kit archive are not source.
+out/
+kit.tar.gz
+best-flight-game-20261219-1200-kit/
+
+# Scratch: probe renders, eye-round copies, unpacked kit copies.
+.probe/

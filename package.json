@@ -1,0 +1,12 @@
+{
+  "name": "squall-line",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SQUALL LINE: a rescue flying boat through Ha Long Bay before Typhoon No. 9",
+  "scripts": {
+    "serve": "node serve.ts",
+    "dossier": "mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts",
+    "assert": "node tools/assert.ts"
+  }
+}
